@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Final Assignment</title>
+
+<style>
+body{
+    font-family: Arial;
+    margin:40px;
+}
+
+h1{
+    text-align:center;
+}
+
+section{
+    margin-bottom:50px;
+}
+
+
+.card{
+    width:200px;
+    height:100px;
+    display:inline-block;
+    margin:15px;
+    padding:15px;
+    text-align:center;
+}
+
+/* TASK 1 */
+.shorthand{border:5px solid red;}
+.eachside{
+    border-top:4px solid blue;
+    border-right:4px dashed green;
+    border-bottom:4px dotted red;
+    border-left:4px double black;
+}
+.dashed{border:4px dashed purple;}
+.double{border:6px double brown;}
+.radius{
+    border:4px solid teal;
+    border-radius:20px;
+}
+.outline{
+    border:4px solid black;
+    outline:4px dashed red;
+    outline-offset:5px;
+}
+
+/* TASK 2 */
+.boxmodel{
+    width:320px;
+    padding:20px;
+    border:6px solid black;
+    margin:30px auto;
+    background:#4CAF50;
+    box-sizing:border-box;
+}
+.inner{
+    background:#03A9F4;
+    padding:15px;
+    color:white;
+}
+
+/* TASK 3 */
+.wrapper{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+}
+.box{
+    width:220px;
+    border:3px solid black;
+}
+.boxA{padding:30px;}
+.boxB{margin:30px;}
+
+/* TASK 4 */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+    max-width:600px;
+}
+.product{
+    border:2px solid #333;
+    border-radius:10px;
+    padding:20px;
+}
+button{
+    padding:8px 15px;
+    background:green;
+    color:white;
+    border:none;
+}
+</style>
+
+</head>
+<body>
+
+<h1>CSS Final Combined Page</h1>
+
+<!-- TASK 1 -->
+<section>
+<h2>Border Properties Demo</h2>
+<div class="card shorthand">Shorthand</div>
+<div class="card eachside">Each Side</div>
+<div class="card dashed">Dashed</div>
+<div class="card double">Double</div>
+<div class="card radius">Rounded</div>
+<div class="card outline">Outline</div>
+</section>
+
+<!-- TASK 2 -->
+<section>
+<h2>Box Model Demo</h2>
+<div class="boxmodel">
+    <div class="inner">
+    Width:320px<br>
+    Padding:20px<br>
+    Border:6px<br>
+    Margin:30px
+    </div>
+</div>
+<p><b>box-sizing:border-box</b> includes padding & border inside width.</p>
+</section>
+
+<!-- TASK 3 -->
+<section>
+<h2>Padding vs Margin Demo</h2>
+<div class="wrapper">
+    <div class="box boxA">
+        Padding box
+        <p>Inner space</p>
+    </div>
+    <div class="box boxB">
+        Margin box
+        <p>Outer space</p>
+    </div>
+</div>
+</section>
+
+<!-- TASK 4 -->
+<section>
+<h2>Product Cards</h2>
+<div class="grid">
+
+<div class="product">
+<h3>Mouse</h3>
+<p>₹799</p>
+<p>Wireless mouse</p>
+<button>Buy</button>
+</div>
+
+<div class="product">
+<h3>Headphones</h3>
+<p>₹1499</p>
+<p>Noise cancel</p>
+<button>Buy</button>
+</div>
+
+<div class="product">
+<h3>Watch</h3>
+<p>₹2999</p>
+<p>Smart watch</p>
+<button>Buy</button>
+</div>
+
+<div class="product">
+<h3>Speaker</h3>
+<p>₹1999</p>
+<p>Bluetooth</p>
+<button>Buy</button>
+</div>
+
+</div>
+</section>
+
+<!-- HOSTING INFO -->
+<section>
+<h2>Hosting Info</h2>
+<p>
+Live URL:<br>
+https://samalashree2024-design.github.io/css-assignment-/
+</p>
+</section>
+
+</body>
+</html>
